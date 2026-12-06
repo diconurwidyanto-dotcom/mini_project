@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison de Flour — Warm & Vintage Artisan Bakery</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Surabaya"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#FAF6F0] text-[#4A3B32] font-sans min-h-screen selection:bg-[#D97706] selection:text-white antialiased">
+
+  <nav class="sticky top-0 z-50 bg-[#FAF6F0]/90 backdrop-blur-md border-b border-[#E5D9C5]">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#hero" class="text-2xl font-serif font-bold tracking-wider text-[#78350F]">
+        Maison de Flour
+      </a>
+      
+      <div class="hidden md:flex space-x-8 font-medium text-[#6B4F35]">
+        <a href="#hero" class="hover:text-[#D97706] transition-colors">Home</a>
+        <a href="#about" class="hover:text-[#D97706] transition-colors">Get to Know Us</a>
+        <a href="#menu" class="hover:text-[#D97706] transition-colors">Our Menu</a>
+        <a href="#contact" class="hover:text-[#D97706] transition-colors">Contact Us</a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden text-[#78350F] focus:outline-none">
+        <i id="mobile-menu-icon" class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-[#FAF6F0] border-b border-[#E5D9C5] px-6 py-4 flex-col space-y-3 font-medium">
+      <a href="#hero" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">Get to Know Us</a>
+      <a href="#menu" class="mobile-link">Our Menu</a>
+      <a href="#contact" class="mobile-link">Contact Us</a>
+    </div>
+  </nav>
+
+  <section id="hero" class="relative max-w-7xl mx-auto px-6 py-20 md:py-32 flex flex-col md:flex-row items-center">
+    <div class="md:w-1/2 space-y-6">
+      <span class="inline-block px-3 py-1 bg-[#E2D4C0] text-[#78350F] text-sm font-semibold rounded-full uppercase tracking-widest">
+        Est. 1988 • French Artisan Bakery
+      </span>
+      <h1 class="text-4xl md:text-6xl font-serif font-bold leading-tight text-[#4A2810]">
+        Kehangatan Resep Klasik di Setiap Gigitan.
+      </h1>
+      <p class="text-lg text-[#6B5A4E]">
+        Menyajikan olahan roti <i>artisan</i> dengan ragi alami dan bahan premium. Dipanggang penuh kehangatan untuk menemani momen berharga kamu.
+      </p>
+      <div class="flex space-x-4 pt-4">
+        <a href="#menu" class="px-6 py-3 bg-[#78350F] text-[#FAF6F0] rounded-lg shadow-md hover:bg-[#5B280B] transition-all flex items-center gap-2">
+          Lihat Menu <i class="fas fa-arrow-right text-sm"></i>
+        </a>
+        <a href="#about" class="px-6 py-3 border border-[#78350F] text-[#78350F] rounded-lg hover:bg-[#E5D9C5]/40 transition-all">
+          Cerita Kami
+        </a>
+      </div>
+    </div>
+
+    <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center relative">
+      <div class="w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl border-8 border-[#E5D9C5] relative z-10">
+        <img 
+          src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" 
+          alt="Maison de Flour Bakery Hero" 
+          className="w-full h-full object-cover"
+        />
+      </div>
+      <div class="absolute -bottom-4 -left-4 bg-[#78350F] text-[#FAF6F0] p-4 rounded-lg shadow-lg z-20 flex items-center gap-3">
+        <i class="fas fa-award text-2xl text-[#FBBF24]"></i>
+        <div>
+          <p class="text-xs font-semibold uppercase">Kualitas Terjamin</p>
+          <p class="text-sm">100% Bahan Alami</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="bg-[#EFE8DC] py-20 border-y border-[#E5D9C5]">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div class="grid grid-cols-2 gap-4">
+        <img 
+          src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=500&q=80" 
+          alt="Baking process" 
+          class="rounded-lg shadow-md w-full h-48 object-cover"
+        />
+        <img 
+          src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=500&q=80" 
+          alt="Fresh pastries" 
+          class="rounded-lg shadow-md w-full h-48 object-cover mt-8"
+        />
+      </div>
+
+      <div class="space-y-6">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-[#4A2810]">
+          Get to Know Us
+        </h2>
+        <p class="text-[#6B5A4E] leading-relaxed">
+          Berawal dari dapur kecil beraroma kayu manis pada tahun 1988, <b>Maison de Flour</b> tumbuh dengan mempertahankan metode pemanggangan tradisional. Kami percaya bahwa roti terbaik lahir dari kesabaran, proses fermentasi ragi alami, dan sentuhan kasih sayang.
+        </p>
+        <div class="grid grid-cols-2 gap-4 pt-2">
+          <div class="flex items-center gap-3">
+            <i class="fas fa-leaf text-2xl text-[#78350F]"></i>
+            <span class="text-sm font-semibold text-[#4A3B32]">Tanpa Pengawet</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i class="fas fa-fire text-2xl text-[#78350F]"></i>
+            <span class="text-sm font-semibold text-[#4A3B32]">Freshly Baked Daily</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="max-w-7xl mx-auto px-6 py-20">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <h2 class="text-3xl md:text-4xl font-serif font-bold text-[#4A2810]">
+        Our Signature Menu
+      </h2>
+      <p class="text-[#6B5A4E] mt-2">
+        Pilihan olahan roti dan minuman hangat terfavorit yang siap menemani harimu.
+      </p>
+
+      <div id="category-container" class="flex flex-wrap justify-center gap-2 mt-8">
+        </div>
+    </div>
+
+    <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      </div>
+  </section>
+
+  <section id="contact" class="bg-[#EFE8DC] py-20 border-t border-[#E5D9C5]">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12">
+      
+      <div class="space-y-6">
+        <h2 class="text-3xl font-serif font-bold text-[#4A2810]">Kunjungi Kedai Kami</h2>
+        <p class="text-[#6B5A4E]">
+          Singgah sejenak untuk menikmati aroma roti segar dan secangkir seduhan hangat.
+        </p>
+
+        <div class="space-y-4">
+          <div class="flex items-start gap-4">
+            <i class="fas fa-map-marker-alt text-xl text-[#78350F] mt-1"></i>
+            <div>
+              <h4 class="font-bold text-[#4A2810]">Lokasi</h4>
+              <p class="text-sm text-[#6B5A4E]">Jl.Merdeka No.23, Kepuh Permai, Kepuh Kiriman, Waru</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <i class="fas fa-clock text-xl text-[#78350F] mt-1"></i>
+            <div>
+              <h4 class="font-bold text-[#4A2810]">Jam Operasional</h4>
+              <p class="text-sm text-[#6B5A4E]">Selasa - Minggu: 07.00 - 20.00 WIB</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <i class="fas fa-phone text-xl text-[#78350F] mt-1"></i>
+            <div>
+              <h4 class="font-bold text-[#4A2810]">Kontak & Reservasi</h4>
+              <p class="text-sm text-[#6B5A4E]">0812-3456-7890 | diconurwidyanto.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full h-80 rounded-xl overflow-hidden border border-[#E5D9C5] shadow-inner bg-[#E2D4C0] flex items-center justify-center relative">
+        <iframe 
+          title="Bakery Location"
+          src="https://maps.google.com/maps?q=Monumen%20Nasional%20Jakarta&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+          class="w-full h-full border-0 contrast-125 opacity-80"
+          allowfullscreen="" 
+          loading="lazy"
+        ></iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-[#4A2810] text-[#FAF6F0] py-12">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div>
+        <h3 class="font-serif text-2xl font-bold">Maison de Flour</h3>
+        <p class="text-xs text-[#E5D9C5] mt-1">© 2026 Maison de Flour. Warmth in Every Slice.</p>
+      </div>
+
+      <div class="flex space-x-6 text-xl text-[#E5D9C5]">
+        <a href="#instagram" class="hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+        <a href="#facebook" class="hover:text-white transition-colors"><i class="fab fa-facebook"></i></a>
+        <a href="#whatsapp" class="hover:text-white transition-colors"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button
+    id="scroll-to-top"
+    class="hidden fixed bottom-6 right-6 z-50 p-3 bg-[#78350F] text-[#FAF6F0] rounded-full shadow-lg hover:bg-[#5B280B] transition-all duration-300 focus:outline-none"
+    aria-label="Scroll to top"
+  >
+    <i class="fas fa-arrow-up text-lg"></i>
+  </button>
+
+  <script>
+    // DATA MENU & KATEGORI
+    const categories = ['All', 'Grandma’s Heritage', 'Artisan Sourdough', 'French Pastry', 'Warm Brews'];
+    
+    const menuItems = [
+      {
+        id: 1,
+        name: 'Classic Cinnamon Roll',
+        category: 'Grandma’s Heritage',
+        price: 'Rp 28.000',
+        description: 'Gulungan kayu manis beraroma kaya dengan glaze mentega resep rahasia keluarga.',
+        image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 2,
+        name: 'Rustic Wild Yeast Sourdough',
+        category: 'Artisan Sourdough',
+        price: 'Rp 45.000',
+        description: 'Roti ragi alami dengan kulit renyah dan bagian dalam yang lembut sempurna.',
+        image: 'https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 3,
+        name: 'Maison Butter Croissant',
+        category: 'French Pastry',
+        price: 'Rp 25.000',
+        description: 'Croissant berlapis khas Prancis dengan aroma mentega murni yang menggiurkan.',
+        image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 4,
+        name: 'Spiced Spelt Loaf',
+        category: 'Artisan Sourdough',
+        price: 'Rp 40.000',
+        description: 'Roti gandum kuno dengan sentuhan rempah pilihan yang kaya rasa.',
+        image: 'https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 5,
+        name: 'Spiced Cardamom Latte',
+        category: 'Warm Brews',
+        price: 'Rp 32.000',
+        description: 'Seduhan kopi hangat dengan ekstrak kapulaga manis yang menenangkan.',
+        image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 6,
+        name: 'Old-Style Apple Pie',
+        category: 'Grandma’s Heritage',
+        price: 'Rp 35.000',
+        description: 'Pai apel karamel hangat bertabur bubuk kayu manis renyah.',
+        image: 'https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?auto=format&fit=crop&w=600&q=80'
+      }
+    ];
+
+    let activeCategory = 'All';
+
+    // RENDER FILTER CATEGORIES
+    const categoryContainer = document.getElementById('category-container');
+    
+    function renderCategories() {
+      categoryContainer.innerHTML = categories.map(cat => `
+        <button
+          onclick="setCategory('${cat}')"
+          class="px-4 py-2 rounded-full text-sm font-medium transition-all ${
+            activeCategory === cat
+              ? 'bg-[#78350F] text-[#FAF6F0] shadow'
+              : 'bg-[#E5D9C5]/50 text-[#6B4F35] hover:bg-[#E5D9C5]'
+          }"
+        >
+          ${cat}
+        </button>
+      `).join('');
+    }
+
+    // RENDER MENU GRID
+    const menuGrid = document.getElementById('menu-grid');
+
+    function renderMenu() {
+      const filtered = activeCategory === 'All' 
+        ? menuItems 
+        : menuItems.filter(item => item.category === activeCategory);
+
+      menuGrid.innerHTML = filtered.map(item => `
+        <div class="bg-[#FAF6F0] border border-[#E5D9C5] rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+          <div class="h-48 overflow-hidden relative">
+            <img 
+              src="${item.image}" 
+              alt="${item.name}" 
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+            />
+            <span class="absolute top-3 right-3 bg-[#FAF6F0]/90 text-[#78350F] px-3 py-1 rounded-full text-xs font-semibold border border-[#E5D9C5]">
+              ${item.category}
+            </span>
+          </div>
+          <div class="p-6 space-y-3">
+            <div class="flex justify-between items-start">
+              <h3 class="font-serif font-bold text-xl text-[#4A2810]">${item.name}</h3>
+              <span class="font-semibold text-[#D97706]">${item.price}</span>
+            </div>
+            <p class="text-sm text-[#6B5A4E] leading-relaxed">${item.description}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      renderCategories();
+      renderMenu();
+    }
+
+    // MOBILE MENU TOGGLE
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileIcon = document.getElementById('mobile-menu-icon');
+
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      mobileMenu.classList.toggle('flex');
+      mobileIcon.classList.toggle('fa-bars');
+      mobileIcon.classList.toggle('fa-times');
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenu.classList.remove('flex');
+        mobileIcon.classList.add('fa-bars');
+        mobileIcon.classList.remove('fa-times');
+      });
+    });
+
+    // SCROLL TO TOP
+    const scrollTopBtn = document.getElementById('scroll-to-top');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        scrollTopBtn.classList.remove('hidden');
+      } else {
+        scrollTopBtn.classList.add('hidden');
+      }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // INITIAL RENDER
+    renderCategories();
+    renderMenu();
+  </script>
+</body>
+</html>

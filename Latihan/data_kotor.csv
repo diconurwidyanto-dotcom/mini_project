@@ -1,0 +1,21 @@
+ID, Nama Pelanggan ,Umur,Jenis Kelamin,Kota,Tanggal Daftar,Harga Pembelian,Kategori,Email
+001,Budi Santoso,25,Laki-laki,Surabaya,2026-01-15,"Rp 150.000",Elektronik,budi@mail.com
+002,  siti aminah ,31,perempuan,surabaya ,15/02/2026,"Rp 75.000",Fashion,siti@mail.com
+003,Andi Wijaya,-5,L,SBY,2026-03-10,200000,Elektronik,andi@mail
+004,Dewi Lestari,28,P,Malang,March 12 2026,N/A,Makanan,dewi@mail.com
+005,RINA MARLINA,,Perempuan,Sidoarjo,2026-04-01,"Rp 1.500.000",Fashion,rina@mail.com
+006,Joko Susilo,45,Laki-laki,Surabaya,2026/04/05,95000,,joko@mail.com
+002,  siti aminah ,31,perempuan,surabaya ,15/02/2026,"Rp 75.000",Fashion,siti@mail.com
+007,Agus Pratama,230,laki-laki,Malang,2026-05-20,-,Elektronik,agus@mail.com
+008,Maya Putri,27,Perempuan,Surabaya,32/05/2026,120000,Makanan,maya@mail.com
+009,Hendra,35,Laki-laki,Sby,2026-06-02,"Rp 50.000",Fashion,
+010,Lina Kartika,29,P,Sidoarjo,2026-06-15,85000,elektronik,lina@mail.com
+011,Fajar Nugroho,?,Laki-laki,Malang,2026-07-01,60000,Makanan,fajar@mail.com
+012,Rudi Hartono,38,L,Surabaya,2026-07-09,999999999,Elektronik,rudi@mail.com
+013,Tari Anggraini,24,Perempuan,Surabaya ,01-08-2026,"Rp 45.000",Fashion,tari@mail.com
+014,Bayu Setiawan,33,Laki-laki,SURABAYA,2026-08-14,110000,Makanan,bayu@mail.com
+005,RINA MARLINA,,Perempuan,Sidoarjo,2026-04-01,"Rp 1.500.000",Fashion,rina@mail.com
+015,Putri Ayu,26,P,Malang,2026-09-03,70000,Fashion,putri@mail.com
+016,Doni Kurniawan,41,laki-laki,Sidoarjo,2026-09-21,130000,Elektronik,doni@mail.com
+017,Eka Wulandari,,perempuan,Surabaya,2026-10-01,N/A,,eka@mail.com
+018,Gilang Ramadhan,30,L,Malang,2026-10-05,"Rp 90.000",Makanan,gilang@mail.com

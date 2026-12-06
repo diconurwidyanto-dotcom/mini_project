@@ -1,0 +1,838 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background-color: #164e63;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #164e63;
+}
+
+h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.kartu-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.kartu h3 {
+    color: #164e63;
+    margin-bottom: 12px;
+}
+
+.kartu p {
+    font-size: 15px;
+    color: #475569;
+}
+
+@media (max-width: 650px) {
+    .kartu-container {
+    grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.kartu {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.kartu:nth-child(1) {
+    border-left: 5px solid #0ea5e9;
+}
+
+.kartu:nth-child(2) {
+    border-left: 5px solid #f59e0b;
+}
+
+.kartu:nth-child(3) {
+    border-left: 5px solid #22c55e;
+}
+
+.kartu:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px rgba(0, 0, 0, 0.12);
+}
+
+.kartu p {
+    line-height: 1.5;
+}
+
+.kartu {
+    padding: 22px;
+    min-height: 125px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+
+    border-radius: 20px;
+}
+
+.kartu h3 {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.kartu p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.kartu {
+    width: fit-content;
+    min-width: 180px;
+    min-height: auto;
+    padding: 16px;
+    justify-self: start;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 30 px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #164e63;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #16a34a;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 35px;
+    margin: 15px;
+    min-height: 230px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #e0f2fe, #f0fdf4);
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 480px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #164e63;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.tombol-laporan {
+
+    display: inline-block;
+    padding: 11px 22px;
+    background-color: #16a34a;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tombol-laporan:hover {
+    background-color: #15803d;
+    transform: translateY(-3px);
+}
+
+.hero-illustration {
+    flex: 1;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #bae6fd, #bbf7d0);
+    font-size: 55px;
+}
+
+.hero-illustration span {
+    display: inline-block;
+    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.12));
+}
+
+
+.scene-langit {
+    position: relative;
+    width: 100%;
+    min-height: 210px;
+    flex: 1;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.matahari {
+    position: absolute;
+    top: 28px;
+    right: 65px;
+    width: 55px;
+    height: 55px;
+    background-color: #FBBF24;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px rgba(251, 191, 36, 0.15);
+}
+
+.awan {
+    position: absolute;
+    width: 82px;
+    height: 25px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.awan::before {
+    content: "";
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    left: 14px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.awan::after {
+    content: "";
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    right: 12px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.awan-kiri {
+    top: 45px;
+    left: 70px;
+}
+
+.awan-kanan {
+    top: 85px;
+    right: 180px;
+    transform: scale(0.8);
+}
+
+.bukit {
+    position: absolute;
+    border-radius: 70% 70% 0 0;
+}
+
+.bukit-belakang {
+    width: 75%;
+    height: 90px;
+    left: -12%;
+    bottom: 40px;
+    background-color: #a7d99b;
+    z-index: 1;
+}
+
+.bukit-depan {
+    width: 78%;
+    height: 85px;
+    left: -18%;
+    bottom: 25px;
+    background-color: #70c47b;
+    z-index: 2;
+}
+
+.sungai {
+    position: absolute;
+    bottom: 0;
+    left: -5%;
+    width: 110%;
+    height: 55px;
+    background: linear-gradient(
+        90deg,
+        #7dd3fc,
+        #38bdf8,
+        #a5f3fc
+    );
+    border-radius: 50% 50% 0 0 / 35% 35% 0 0;
+    z-index: 3;
+}
+
+.awan {
+    z-index: 4;
+}
+
+.rumah {
+    position: absolute;
+    bottom: 45px;
+    width: 90px;
+    height: 85px;
+    z-index: 5;
+}
+
+.rumah-kiri {
+    left: 53%;
+}
+
+.rumah-kanan {
+    right: 10%;
+    transform: scale(0.85);
+    transform-origin: bottom right;
+}
+
+.atap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 90px;
+    height: 40px;
+    background-color: #e76f51;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.badan-rumah {
+    position: absolute;
+    bottom: 0;
+    left: 8px;
+    width: 74px;
+    height: 50px;
+    background-color: #fff1d6;
+    border: 2px solid #b45309;
+}
+
+.jendela {
+    position: absolute;
+    top: 9px;
+    left: 10px;
+    width: 14px;
+    height: 14px;
+    background-color: #7dd3fc;
+    border: 2px solid #92400e;
+}
+
+.pintu {
+    position: absolute;
+    right: 10px;
+    bottom: 0;
+    width: 16px;
+    height: 28px;
+    background-color: #b77942;
+    border-radius: 3px 3px 0 0;
+}
+
+.pohon {
+    position: absolute;
+    bottom: 38px;
+    width: 55px;
+    height: 85px;
+    z-index: 6;
+}
+
+.pohon-kiri {
+    left: 8%;
+}
+
+.pohon-kanan {
+    right: 3%;
+    transform: scale(1.2);
+    transform-origin: bottom center;
+}
+
+.daun {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(
+        135deg,
+        #86c96b,
+        #299b58
+    );
+    border-radius: 50%;
+    box-shadow: 0 3px 8px rgba(22, 101, 52, 0.2);
+}
+
+.batang {
+    position: absolute;
+    bottom: 0;
+    left: 21px;
+    width: 13px;
+    height: 35px;
+    background-color: #96613d;
+    border-radius: 4px;
+}
+
+.jalan-desa {
+    position: absolute;
+    bottom: 18px;
+    left: 35%;
+    width: 42%;
+    height: 45px;
+
+    background-color: #f5d6a5;
+    border: 3px solid #e5bd83;
+
+    border-radius: 50% 45% 0 0;
+    transform: rotate(-7deg);
+
+    z-index: 4;
+}
+
+.hero-illustration {
+    flex: 1;
+    min-width: 0;
+    min-height: 260px;
+    padding: 0;
+    display: block;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.scene-langit {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    min-height: 260px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: linear-gradient(
+        180deg,
+        #b9e8f5 0%,
+        #e0f4f2 65%,
+        #d1edcc 100%
+    );
+}
+
+.matahari {
+    position: absolute;
+    top: 27px;
+    right: 55px;
+    width: 58px;
+    height: 58px;
+    background: #ffd166;
+    border-radius: 50%;
+    box-shadow: 0 0 25px rgba(255, 209, 102, 0.4);
+    z-index: 1;
+}
+
+.awan {
+    position: absolute;
+    width: 85px;
+    height: 24px;
+    background: #ffffff;
+    border-radius: 30px;
+    z-index: 5;
+}
+
+.awan::before {
+    content: "";
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    left: 13px;
+    bottom: 3px;
+    background: #ffffff;
+    border-radius: 50%;
+}
+
+.awan::after {
+    content: "";
+    position: absolute;
+    width: 27px;
+    height: 27px;
+    right: 12px;
+    bottom: 3px;
+    background: #ffffff;
+    border-radius: 50%;
+}
+
+.awan-kiri {
+    top: 48px;
+    left: 13%;
+}
+
+.awan-kanan {
+    top: 88px;
+    right: 28%;
+    transform: scale(0.8);
+}
+
+.bukit {
+    position: absolute;
+}
+
+.bukit-belakang {
+    left: -12%;
+    bottom: 43px;
+    width: 85%;
+    height: 130px;
+    background: #a8d99b;
+    border-radius: 70% 50% 0 0 / 75% 65% 0 0;
+    transform: rotate(-4deg);
+    z-index: 1;
+}
+
+.bukit-depan {
+    right: -13%;
+    bottom: 34px;
+    width: 82%;
+    height: 125px;
+    background: #70c47b;
+    border-radius: 60% 65% 0 0 / 75% 65% 0 0;
+    transform: rotate(5deg);
+    z-index: 2;
+}
+
+.sungai {
+    position: absolute;
+    left: -10%;
+    bottom: 0;
+    width: 120%;
+    height: 48px;
+    background: linear-gradient(
+        90deg,
+        #7dd3fc,
+        #38bdf8,
+        #a5f3fc
+    );
+    border-radius: 50% 50% 0 0 / 35% 35% 0 0;
+    z-index: 3;
+}
+
+.jalan-desa {
+    position: absolute;
+    left: 32%;
+    bottom: 19px;
+    width: 42%;
+    height: 34px;
+    background: #f5d6a5;
+    border: 2px solid #e5bd83;
+    border-radius: 50% 45% 0 0;
+    transform: rotate(-7deg);
+    z-index: 4;
+}
+
+.rumah {
+    position: absolute;
+    bottom: 48px;
+    width: 88px;
+    height: 88px;
+    z-index: 6;
+}
+
+.rumah-kiri {
+    left: 43%;
+}
+
+.rumah-kanan {
+    right: 8%;
+    transform: scale(0.8);
+    transform-origin: bottom right;
+}
+
+.atap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 88px;
+    height: 42px;
+    background: #e76f51;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    z-index: 2;
+}
+
+.rumah-kanan .atap {
+    background: #438b78;
+}
+
+.badan-rumah {
+    position: absolute;
+    left: 7px;
+    bottom: 0;
+    width: 74px;
+    height: 52px;
+    background: #fff1d6;
+    border: 2px solid #b45309;
+}
+
+.jendela {
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    width: 16px;
+    height: 16px;
+    background: #7dd3fc;
+    border: 2px solid #92400e;
+}
+
+.pintu {
+    position: absolute;
+    right: 9px;
+    bottom: 0;
+    width: 17px;
+    height: 29px;
+    background: #b77942;
+    border-radius: 3px 3px 0 0;
+}
+
+.pohon {
+    position: absolute;
+    bottom: 38px;
+    width: 60px;
+    height: 88px;
+    z-index: 7;
+}
+
+.pohon-kiri {
+    left: 7%;
+}
+
+.pohon-kanan {
+    right: 3%;
+    transform: scale(1.15);
+    transform-origin: bottom center;
+}
+
+.daun {
+    position: absolute;
+    top: 0;
+    left: 3px;
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(
+        135deg,
+        #a3d977,
+        #299b58
+    );
+    border-radius: 50%;
+    box-shadow: 0 3px 9px rgba(22, 101, 52, 0.2);
+}
+
+.batang {
+    position: absolute;
+    bottom: 0;
+    left: 23px;
+    width: 13px;
+    height: 38px;
+    background: #96613d;
+    border-radius: 4px;
+}
+
+@media (max-width: 650px) {
+    .hero {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-illustration {
+        width: 100%;
+    }
+
+    .scene-langit {
+        height: 230px;
+        min-height: 230px;
+    }
+}
+
+.jalan-desa {
+    z-index: 3;
+}
+
+.sungai {
+    z-index: 4;
+}
+
+.rumah {
+    z-index: 6;
+}
+
+.pohon {
+    z-index: 7;
+}
+
+
+/* ==================================
+   NATURAL LANDSCAPE SIAGAWARGA
+================================== */
+
+/* Langit lebih lembut */
+.scene-langit {
+    border-radius: 24px;
+    background: linear-gradient(
+        180deg,
+        #bceafa 0%,
+        #d9f4ec 70%,
+        #e8f5cf 100%
+    );
+}
+
+/* Bukit belakang: bentuk lebih organik */
+.bukit-belakang {
+    left: -15%;
+    bottom: 38px;
+    width: 90%;
+    height: 140px;
+
+    border-radius: 55% 45% 0 0 / 75% 65% 0 0;
+
+    transform: rotate(-3deg);
+
+    background: linear-gradient(
+        135deg,
+        #b9df9a,
+        #8acb83
+    );
+}
+
+/* Bukit depan */
+.bukit-depan {
+    right: -15%;
+    bottom: 32px;
+    width: 90%;
+    height: 120px;
+
+    border-radius: 48% 52% 0 0 / 75% 65% 0 0;
+
+    transform: rotate(3deg);
+
+    background: linear-gradient(
+        135deg,
+        #83cc82,
+        #48a96a
+    );
+}
+
+/* Sungai dengan lekukan alami */
+.sungai {
+    left: -10%;
+    bottom: -8px;
+    width: 120%;
+    height: 55px;
+
+    border-radius: 55% 45% 0 0 / 40% 30% 0 0;
+
+    transform: rotate(-1deg);
+
+    border: none;
+
+    background: linear-gradient(
+        90deg,
+        #8be0f5,
+        #38bdf8,
+        #78d9ed
+    );
+}
+
+/* Jalan kecil yang melengkung */
+.jalan-desa {
+    left: 38%;
+    bottom: 26px;
+    width: 32%;
+    height: 50px;
+
+    border: none;
+
+    border-radius: 70% 30% 0 0 / 65% 50% 0 0;
+
+    transform: rotate(-10deg);
+
+    background: linear-gradient(
+        135deg,
+        #f8dfb5,
+        #eac58e
+    );
+
+    z-index: 3;
+}
+
+/* Rumah dibuat lebih lembut */
+.badan-rumah {
+    border-radius: 3px 3px 0 0;
+    border: 1px solid #d3a46c;
+}
+
+.pintu {
+    border-radius: 5px 5px 0 0;
+}
+
+/* Pohon dibuat lebih natural */
+.daun {
+    background: linear-gradient(
+        135deg,
+        #a5d76d,
+        #57ae60,
+        #388b54
+    );
+
+    border-radius: 48% 52% 45% 55%;
+    box-shadow: 0 4px 10px rgba(22, 101, 52, 0.15);
+}
+
+/* Batang pohon */
+.batang {
+    background: linear-gradient(
+        90deg,
+        #a8794f,
+        #80502e
+    );
+
+    border-radius: 5px 5px 3px 3px;
+}

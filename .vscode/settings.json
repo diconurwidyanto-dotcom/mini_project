@@ -1,0 +1,15 @@
+{
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "python.testing.unittestArgs": ["-v", "-s", "./Latihan", "-p", "*test.py"],
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestEnabled": true,
+  "editor.formatOnSave": true,
+  "files.autoSave": "afterDelay",
+  "python-envs.pythonProjects": [
+    {
+      "path": "aplikasi.py",
+      "envManager": "ms-python.python:system",
+      "packageManager": "ms-python.python:pip"
+    }
+  ]
+}
